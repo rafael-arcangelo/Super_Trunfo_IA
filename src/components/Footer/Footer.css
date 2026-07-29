@@ -1,0 +1,9 @@
+.footer {
+  padding: 16px;
+
+  text-align: center;
+
+  background: var(--color-surface);
+
+  margin-top: auto;
+}

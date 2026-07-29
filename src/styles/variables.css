@@ -1,0 +1,17 @@
+:root {
+  --color-primary: #1e3a8a;
+  --color-secondary: #3b82f6;
+  --color-accent: #fbbf24;
+
+  --color-background: #111827;
+  --color-surface: #1f2937;
+
+  --color-text: #f9fafb;
+  --color-text-secondary: #d1d5db;
+
+  --radius: 12px;
+
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+
+  --transition: 0.3s ease;
+}
